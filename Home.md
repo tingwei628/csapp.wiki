@@ -1,3 +1,4 @@
 - [Website](https://csapp.cs.cmu.edu/3e/labs.html)
 - [Videos](https://www.youtube.com/playlist?list=PLcQU3vbfgCc9sVAiHf5761UUApjZ3ZD3x)
 - [Exercises](https://github.com/DesmondoRay/CSAPP-3e)
+- [CS:APP 深入理解計算機系統 LAB 筆記](https://hackmd.io/@Chang-Chia-Chi/CSAPP/https%3A%2F%2Fhackmd.io%2F%40Chang-Chia-Chi%2FH1E3L6oOt)
