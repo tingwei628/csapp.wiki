@@ -1,2 +1,3 @@
 - [Website](https://csapp.cs.cmu.edu/3e/labs.html)
 - [Videos](https://www.youtube.com/playlist?list=PLcQU3vbfgCc9sVAiHf5761UUApjZ3ZD3x)
+- [Exercises](https://github.com/DesmondoRay/CSAPP-3e)
